@@ -1,4 +1,4 @@
-﻿namespace SARRIA_IT202WMT_LabPractical2_Midterm
+﻿namespace SARRIA_IT202WMT_LabExam2_Midterm
 {
     partial class Form1
     {
@@ -84,7 +84,7 @@
             // 
             // btnIceTea
             // 
-            this.btnIceTea.BackgroundImage = global::SARRIA_IT202WMT_LabPractical2_Midterm.Properties.Resources.icedtea;
+            this.btnIceTea.BackgroundImage = global::SARRIA_IT202WMT_LabExam2_Midterm.Properties.Resources.icedtea;
             this.btnIceTea.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
             this.btnIceTea.Location = new System.Drawing.Point(255, 32);
             this.btnIceTea.Name = "btnIceTea";
@@ -95,7 +95,7 @@
             // 
             // btnRoyal
             // 
-            this.btnRoyal.BackgroundImage = global::SARRIA_IT202WMT_LabPractical2_Midterm.Properties.Resources.royal;
+            this.btnRoyal.BackgroundImage = global::SARRIA_IT202WMT_LabExam2_Midterm.Properties.Resources.royal;
             this.btnRoyal.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
             this.btnRoyal.Location = new System.Drawing.Point(690, 321);
             this.btnRoyal.Name = "btnRoyal";
@@ -106,7 +106,7 @@
             // 
             // btmSprite
             // 
-            this.btmSprite.BackgroundImage = global::SARRIA_IT202WMT_LabPractical2_Midterm.Properties.Resources.sprite;
+            this.btmSprite.BackgroundImage = global::SARRIA_IT202WMT_LabExam2_Midterm.Properties.Resources.sprite;
             this.btmSprite.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
             this.btmSprite.Location = new System.Drawing.Point(598, 321);
             this.btmSprite.Name = "btmSprite";
@@ -117,7 +117,7 @@
             // 
             // btnCoke
             // 
-            this.btnCoke.BackgroundImage = global::SARRIA_IT202WMT_LabPractical2_Midterm.Properties.Resources.coke;
+            this.btnCoke.BackgroundImage = global::SARRIA_IT202WMT_LabExam2_Midterm.Properties.Resources.coke;
             this.btnCoke.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
             this.btnCoke.Location = new System.Drawing.Point(3, 32);
             this.btnCoke.Name = "btnCoke";
@@ -128,7 +128,7 @@
             // 
             // btnRice
             // 
-            this.btnRice.BackgroundImage = global::SARRIA_IT202WMT_LabPractical2_Midterm.Properties.Resources.rice;
+            this.btnRice.BackgroundImage = global::SARRIA_IT202WMT_LabExam2_Midterm.Properties.Resources.rice;
             this.btnRice.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
             this.btnRice.Location = new System.Drawing.Point(738, 179);
             this.btnRice.Name = "btnRice";
@@ -139,7 +139,7 @@
             // 
             // btnTapa
             // 
-            this.btnTapa.BackgroundImage = global::SARRIA_IT202WMT_LabPractical2_Midterm.Properties.Resources.tapa;
+            this.btnTapa.BackgroundImage = global::SARRIA_IT202WMT_LabExam2_Midterm.Properties.Resources.tapa;
             this.btnTapa.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
             this.btnTapa.Location = new System.Drawing.Point(641, 179);
             this.btnTapa.Name = "btnTapa";
@@ -150,7 +150,7 @@
             // 
             // btnBurger
             // 
-            this.btnBurger.BackgroundImage = global::SARRIA_IT202WMT_LabPractical2_Midterm.Properties.Resources.burger;
+            this.btnBurger.BackgroundImage = global::SARRIA_IT202WMT_LabExam2_Midterm.Properties.Resources.burger;
             this.btnBurger.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
             this.btnBurger.Location = new System.Drawing.Point(544, 179);
             this.btnBurger.Name = "btnBurger";
@@ -161,7 +161,7 @@
             // 
             // btnSteak
             // 
-            this.btnSteak.BackgroundImage = global::SARRIA_IT202WMT_LabPractical2_Midterm.Properties.Resources.burgersteak;
+            this.btnSteak.BackgroundImage = global::SARRIA_IT202WMT_LabExam2_Midterm.Properties.Resources.burgersteak;
             this.btnSteak.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
             this.btnSteak.Location = new System.Drawing.Point(738, 88);
             this.btnSteak.Name = "btnSteak";
@@ -172,7 +172,7 @@
             // 
             // btnChicken
             // 
-            this.btnChicken.BackgroundImage = global::SARRIA_IT202WMT_LabPractical2_Midterm.Properties.Resources.chicken;
+            this.btnChicken.BackgroundImage = global::SARRIA_IT202WMT_LabExam2_Midterm.Properties.Resources.chicken;
             this.btnChicken.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
             this.btnChicken.Location = new System.Drawing.Point(641, 88);
             this.btnChicken.Name = "btnChicken";
@@ -183,7 +183,7 @@
             // 
             // btnSpaghetti
             // 
-            this.btnSpaghetti.BackgroundImage = global::SARRIA_IT202WMT_LabPractical2_Midterm.Properties.Resources.spaghetti;
+            this.btnSpaghetti.BackgroundImage = global::SARRIA_IT202WMT_LabExam2_Midterm.Properties.Resources.spaghetti;
             this.btnSpaghetti.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
             this.btnSpaghetti.Location = new System.Drawing.Point(544, 88);
             this.btnSpaghetti.Name = "btnSpaghetti";

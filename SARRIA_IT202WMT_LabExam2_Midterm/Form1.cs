@@ -8,7 +8,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace SARRIA_IT202WMT_LabPractical2_Midterm
+namespace SARRIA_IT202WMT_LabExam2_Midterm
 {
     public partial class Form1 : Form
     {

@@ -4,7 +4,7 @@ using System.Linq;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace SARRIA_IT202WMT_LabPractical2_Midterm
+namespace SARRIA_IT202WMT_LabExam2_Midterm
 {
     internal static class Program
     {

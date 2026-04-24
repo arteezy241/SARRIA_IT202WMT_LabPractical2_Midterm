@@ -6,8 +6,8 @@
     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
     <ProjectGuid>{BFC18594-9D67-4752-9DAE-A08405C1B5B8}</ProjectGuid>
     <OutputType>WinExe</OutputType>
-    <RootNamespace>SARRIA_IT202WMT_LabPractical2_Midterm</RootNamespace>
-    <AssemblyName>SARRIA_IT202WMT_LabPractical2_Midterm</AssemblyName>
+    <RootNamespace>SARRIA_IT202WMT_LabExam2_Midterm</RootNamespace>
+    <AssemblyName>SARRIA_IT202WMT_LabExam2_Midterm</AssemblyName>
     <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
     <FileAlignment>512</FileAlignment>
     <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>

@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace SARRIA_IT202WMT_LabPractical2_Midterm.Properties {
+namespace SARRIA_IT202WMT_LabExam2_Midterm.Properties {
     using System;
     
     
@@ -39,7 +39,7 @@ namespace SARRIA_IT202WMT_LabPractical2_Midterm.Properties {
         internal static global::System.Resources.ResourceManager ResourceManager {
             get {
                 if (object.ReferenceEquals(resourceMan, null)) {
-                    global::System.Resources.ResourceManager temp = new global::System.Resources.ResourceManager("SARRIA_IT202WMT_LabPractical2_Midterm.Properties.Resources", typeof(Resources).Assembly);
+                    global::System.Resources.ResourceManager temp = new global::System.Resources.ResourceManager("SARRIA_IT202WMT_LabExam2_Midterm.Properties.Resources", typeof(Resources).Assembly);
                     resourceMan = temp;
                 }
                 return resourceMan;

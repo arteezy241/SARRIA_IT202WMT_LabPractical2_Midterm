@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace SARRIA_IT202WMT_LabPractical2_Midterm.Properties {
+namespace SARRIA_IT202WMT_LabExam2_Midterm.Properties {
     
     
     [global::System.Runtime.CompilerServices.CompilerGeneratedAttribute()]
